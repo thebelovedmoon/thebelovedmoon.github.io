@@ -6,9 +6,9 @@ function webQry() {
 
     document.title = "about the First Maria🍃";
 
-    document.getElementById("navHome").setAttribute("style", "display: none;");
-    document.getElementById("navProfile").setAttribute("style", "display: block;");
-    document.getElementById("navPodcast").setAttribute("style", "display: none;");
+    document.querySelector("#navHome").setAttribute("style", "display: none;");
+    document.querySelector("#navProfile").setAttribute("style", "display: block;");
+    document.querySelector("#navPodcast").setAttribute("style", "display: none;");
 
     navBtnHide(vt);
 
@@ -16,11 +16,11 @@ function webQry() {
 
     document.title = "State of the VTuber Community";
 
-    document.getElementById("navHome").setAttribute("style", "display: none;");
-    document.getElementById("navProfile").setAttribute("style", "display: none;");
-    document.getElementById("navPodcast").setAttribute("style", "display: block;");
+    document.querySelector("#navHome").setAttribute("style", "display: none;");
+    document.querySelector("#navProfile").setAttribute("style", "display: none;");
+    document.querySelector("#navPodcast").setAttribute("style", "display: block;");
 
-    document.getElementById("vtLogo").src = "/assets/images/content/firstMaria/stateofvtuber/logo.png"
+    document.querySelector("#vtLogo").src = "/assets/images/content/firstMaria/stateofvtuber/logo.png"
 
     navBtnHide(vt);
 

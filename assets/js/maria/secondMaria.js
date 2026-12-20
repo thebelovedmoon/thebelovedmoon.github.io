@@ -6,9 +6,9 @@ function webQry() {
     
     document.title = "about the Second Maria🪷";
     
-    document.getElementById("navHome").setAttribute("style", "display: none;");
-    document.getElementById("navProfile").setAttribute("style", "display: block;");
-    document.getElementById("navHiatus").setAttribute("style", "display: none;");
+    document.querySelector("#navHome").setAttribute("style", "display: none;");
+    document.querySelector("#navProfile").setAttribute("style", "display: block;");
+    document.querySelector("#navHiatus").setAttribute("style", "display: none;");
 
     navBtnHide(vt);
     
@@ -16,9 +16,9 @@ function webQry() {
     
     document.title = "the Hiatus Note🪷";
     
-    document.getElementById("navHome").setAttribute("style", "display: none;");
-    document.getElementById("navProfile").setAttribute("style", "display: none;");
-    document.getElementById("navHiatus").setAttribute("style", "display: block;");
+    document.querySelector("#navHome").setAttribute("style", "display: none;");
+    document.querySelector("#navProfile").setAttribute("style", "display: none;");
+    document.querySelector("#navHiatus").setAttribute("style", "display: block;");
     
     let whtn = document.querySelectorAll("header > div > span[class='material-symbols-rounded']");
     for (let icn of whtn) { icn.setAttribute("style", "color: #ffffff;"); }

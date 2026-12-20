@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8">
+    <meta name="referrer" content="no-referrer">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="thebelovedmoon">
     <title>Hina Oujo, the Third Maria🌸</title>
@@ -47,7 +48,8 @@
   </head>
   <body onload="init()">
     <div id="loadBlock"> <!-- splash screen -->
-      <img id="loaderFade" src="https://vtresmarias.github.io/assets/web/load_icon.png" alt="">
+      <!-- <img id="loaderFade" src="/assets/web/load_icon.png" alt=""> -->
+      <span id="loaderFade" class="segLdrTrial" data-spinnerversion="2" data-spinnertype="normal" data-spinnerspeed="30"></span>
     </div>
     <div isMobile id="mobileNav">
       <span id="miscBtn2" class="material-symbols-rounded"></span>
@@ -55,7 +57,7 @@
       <span id="about-mobile" class="material-symbols-rounded" title="about the vtuber" onclick="{ window.location.replace('/hinaoujo?vt=about'); }">account_circle</span>
       <span id="sayonara-mobile" class="material-symbols-rounded" title="read the Parting Note" onclick="{ window.location.replace('/hinaoujo?vt=sayonara'); }">description</span>
       <span id="hinaversary-mobile" class="material-symbols-rounded" title="#HinaVersary" onclick="{ window.location.replace('/hinaoujo?vt=hinaversary'); }">cake</span>
-      <span class="material-symbols-rounded" title="「VTresMarias - V三人のマリア - 」" onclick="{ window.open('https://vtresmarias.github.io'); }">spa</span>
+      <span id="vtmBtn" class="material-symbols-rounded" title="「VTresMarias - V三人のマリア - 」" onclick="{ window.open('https://vtresmarias.github.io'); }">spa</span>
       <span class="material-symbols-rounded" title="Close Panel" onclick="{ panelClose(); }">close</span>
     </div>
     <header>
@@ -66,7 +68,7 @@
         <span id="about-desktop" class="material-symbols-rounded" title="about the vtuber" onclick="{ window.location.replace('/hinaoujo?vt=about'); }">account_circle</span>
         <span id="sayonara-desktop" class="material-symbols-rounded" title="read the Parting Note" onclick="{ window.location.replace('/hinaoujo?vt=sayonara'); }">description</span>
         <span id="hinaversary-desktop" class="material-symbols-rounded" title="#HinaVersary" onclick="{ window.location.replace('/hinaoujo?vt=hinaversary'); }">cake</span>
-        <span class="material-symbols-rounded" title="「VTresMarias - V三人のマリア - 」" onclick="{ window.open('https://vtresmarias.github.io'); }">spa</span>
+        <span id="vtmBtn" class="material-symbols-rounded" title="「VTresMarias - V三人のマリア - 」" onclick="{ window.open('https://vtresmarias.github.io'); }">spa</span>
       </div>
       <div isMobile class="urlRefs">
         <span class="material-symbols-rounded" title="open panel" onclick="{ panelOpen(); }">menu</span>
@@ -272,7 +274,11 @@
               <b>#HinaVersary💗🌸 Year 5 - ep.1 (20 Jun 2027)</b>
             </i></p>
             <br><br>
-            <iframe class="hinaVersaryEmbed" src="https://www.youtube-nocookie.com/embed/51Bwkw5L3As?rel=0&amp;playsinline=1" allowfullscreen=""></iframe>
+            <iframe class="hinaVersaryEmbed"
+              src="https://www.youtube-nocookie.com/embed/51Bwkw5L3As?rel=0&amp;playsinline=1"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen="">
+            </iframe>
           </div>
         </div>
       </div>

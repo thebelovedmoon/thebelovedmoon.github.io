@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8">
+    <meta name="referrer" content="no-referrer">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="thebelovedmoon">
     <title>Mother Agatha, the First Maria🍃</title>
@@ -49,7 +50,8 @@
   </head>
   <body onload="init()">
     <div id="loadBlock"> <!-- splash screen -->
-      <img id="loaderFade" src="https://vtresmarias.github.io/assets/web/load_icon.png" alt="">
+      <!-- <img id="loaderFade" src="/assets/web/load_icon.png" alt=""> -->
+      <span id="loaderFade" class="segLdrTrial" data-spinnerversion="2" data-spinnertype="normal" data-spinnerspeed="30"></span>
     </div>
     <div isMobile id="mobileNav">
       <span id="miscBtn2" class="material-symbols-rounded"></span>
@@ -59,7 +61,7 @@
       <span id="blog-mobile" class="material-symbols-rounded" title="read the blog" onclick="{ window.open('/blog'); }">rss_feed</span>
       <span id="stateofvtuber-mobile" class="material-symbols-rounded" title="#StateOfVTuber" onclick="{ window.location.replace('/?vt=stateofvtuber'); }">podcasts</span>
       <span id="cosplay-mobile" class="material-symbols-rounded" title="コスプレのマリア💐" onclick="{ window.open('https://vtresmarias.github.io/cosmaria'); }">photo_prints</span>
-      <span class="material-symbols-rounded" title="「VTresMarias - V三人のマリア - 」" onclick="{ window.open('https://vtresmarias.github.io'); }">spa</span>
+      <span id="vtmBtn" class="material-symbols-rounded" title="「VTresMarias - V三人のマリア - 」" onclick="{ window.open('https://vtresmarias.github.io'); }">spa</span>
       <span class="material-symbols-rounded" title="Close Panel" onclick="{ panelClose(); }">close</span>
     </div>
     <header>
@@ -72,7 +74,7 @@
         <span id="blog-desktop" class="material-symbols-rounded" title="read the blog" onclick="{ window.open('/blog'); }">rss_feed</span>
         <span id="stateofvtuber-desktop" class="material-symbols-rounded" title="#StateOfVTuber" onclick="{ window.location.replace('/?vt=stateofvtuber'); }">podcasts</span>
         <span id="cosplay-desktop" class="material-symbols-rounded" title="コスプレのマリア💐" onclick="{ window.open('https://vtresmarias.github.io/cosmaria'); }">photo_prints</span>
-        <span class="material-symbols-rounded" title="「VTresMarias - V三人のマリア - 」" onclick="{ window.open('https://vtresmarias.github.io'); }">spa</span>
+        <span id="vtmBtn" class="material-symbols-rounded" title="「VTresMarias - V三人のマリア - 」" onclick="{ window.open('https://vtresmarias.github.io'); }">spa</span>
       </div>
       <div isMobile class="urlRefs">
         <span class="material-symbols-rounded" title="open panel" onclick="{ panelOpen(); }">menu</span>

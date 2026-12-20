@@ -29,11 +29,26 @@ body {
   color: #3d374c;
 }
 
-h1, h2, h3, h4, h5, h6 { text-shadow: 2px 4px 16px #3d374c80; }
+h1, h2, h3, h4, h5, h6 {
+  /* text-shadow: 2px 4px 16px #3d374c80; */
+  -webkit-filter: drop-shadow(6px 6px 8px #3d374c80);
+  filter: drop-shadow(6px 6px 8px #3d374c80);
+}
 h1 {
   font-style: italic;
   text-align: center;
 }
+
+.emoji {
+  display: inline !important;
+  font-style: normal !important;
+}
+
+.segLdrTrial {
+  visibility: hidden;
+  font-size: 5rem !important;
+}
+.segLdrTrial.isReady { visibility: visible; }
 
 img, video {
   max-width: 100%;
@@ -60,7 +75,7 @@ button {
   -moz-transition: 0.75s;
   -o-transition: 0.75s;
   transition: 0.75s;
-  filter: drop-shadow(2px 4px 16px #3d374c80);
+  filter: drop-shadow(6px 6px 8px #3d374c80);
 }
 button:hover { background-color: #66a898; }
 button:active {
@@ -105,11 +120,3 @@ html {
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
-
-/*
-
-  box-shadow: 2px 4px 100px 16px [#3d374c80/#dcc6bb80];
-  filter: drop-shadow(2px 4px 16px [#3d374c80/#dcc6bb80]);
-  text-shadow: 2px 4px 16px [#3d374c80/#dcc6bb80];
-
-*/

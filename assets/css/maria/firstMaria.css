@@ -44,8 +44,8 @@
 img[stateLogo] {
   width: 625px;
   margin: 0 auto;
-  -webkit-filter: drop-shadow(2px 4px 16px #3d374c80);
-  filter: drop-shadow(2px 4px 16px #3d374c80);
+  -webkit-filter: drop-shadow(6px 6px 8px #3d374c80);
+  filter: drop-shadow(6px 6px 8px #3d374c80);
 }
 img[vtm-partner] {
   -webkit-filter: brightness(0) invert(1);
